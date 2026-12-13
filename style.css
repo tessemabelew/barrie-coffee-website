@@ -248,3 +248,73 @@ footer {
         min-height: 60vh;
     }
 }
+
+/* Barrie Coffee Farm Story */
+
+.coffee-story {
+    margin: 60px auto 20px;
+    padding: 40px 20px;
+    max-width: 1000px;
+    background: #f5f1e8;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.story-label {
+    color: #98743c;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.coffee-story h2 {
+    color: #243e2c;
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.story-description {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    color: #555;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.coffee-video {
+    max-width: 400px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 14px;
+    background: #000;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+.coffee-video video {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.story-tagline {
+    margin-top: 25px;
+    color: #98743c;
+    font-style: italic;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .coffee-story {
+        padding: 30px 15px;
+        margin-top: 35px;
+    }
+
+    .coffee-story h2 {
+        font-size: 25px;
+    }
+
+    .coffee-video {
+        max-width: 100%;
+    }
+}
+
